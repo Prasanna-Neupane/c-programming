@@ -10,7 +10,7 @@ int main() {
     printf("enter 2 digits: ");
     scanf("%d %d", &num, &num2);
 
-    while(rem!=0)
+    while(num2!=0)
     {
         rem = num%num2;
         num = num2;
