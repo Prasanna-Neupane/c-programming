@@ -1,8 +1,8 @@
 #include <stdio.h>
-#include<stdlib.h>
+
 
 int main() {
-    system("cls");
+    
     int a[] = {23, 45, 643, 234, 246, 65, 346, 987};
     int *p, sum = 0;
     
